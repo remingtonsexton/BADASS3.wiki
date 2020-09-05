@@ -1,4 +1,4 @@
-### `ValueError: `x0` violates bound constraints.`
+### `ValueError: x0 violates bound constraints.`
 
 There is a critical defect with scipy version 1.5.1 that will cause an error during the initial fitting process when `scipy.optimize.minimize()` is used:
 
