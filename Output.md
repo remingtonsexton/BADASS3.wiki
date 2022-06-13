@@ -78,7 +78,8 @@ from astropy.table import Table
 
 table = Table.read('par_table.fits')
 pandas_df = table.to_pandas()
-print pandas_df
+pandas_df["parameter"] = pandas_df["parameter"].str.decode('utf-8')
+print(pandas_df)
 ```
 which shows
 
